@@ -9,7 +9,7 @@ app.use(cors(
     {
         origin: ["http://localhost:5173",
             //production
-            "http://77.37.47.79:4000"
+            "http://77.37.47.79:5174"
         ],
         credentials: true,
     }
