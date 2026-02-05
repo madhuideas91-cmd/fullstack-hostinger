@@ -7,8 +7,9 @@ const app = express();
 app.use(express.json());
 app.use(cors(
     {
-        origin: ["http://localhost:5173"
+        origin: ["http://localhost:5173",
             //production
+            "http://77.37.47.79:4000"
         ],
         credentials: true,
     }
